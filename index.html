@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EbookUntukmu — Perpustakaan Digital Mahasiswa & Akuntansi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f3f4f6;
+            color: #111827;
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Standar kontainer mobile-first ala Lynk.id */
+        .lynk-container {
+            max-width: 480px;
+            margin: 0 auto;
+            min-height: 100vh;
+            background-color: #ffffff;
+            box-shadow: 0 4px 25px rgba(0, 0, 0, 0.05);
+        }
+        .card-hover {
+            transition: transform 0.18s ease, box-shadow 0.18s ease;
+        }
+        .card-hover:active {
+            transform: scale(0.985);
+        }
+        ::-webkit-scrollbar {
+            width: 5px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="lynk-container pb-12">
+
+    <!-- Header / Cover Banner Ala Lynk.id -->
+    <div class="relative bg-gradient-to-br from-emerald-700 via-teal-700 to-slate-900 pt-10 pb-16 px-6 text-center text-white rounded-b-3xl">
+        <div class="inline-flex items-center gap-1.5 bg-white/15 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-medium mb-4 border border-white/20">
+            <span class="w-2 h-2 rounded-full bg-emerald-300 animate-pulse"></span>
+            Akses Otomatis 24/7 via QRIS & E-Wallet
+        </div>
+        
+        <!-- Avatar Profil -->
+        <div class="w-20 h-20 mx-auto bg-white text-emerald-800 rounded-2xl shadow-lg flex items-center justify-center text-2xl font-extrabold mb-3 border-2 border-emerald-200">
+            EU
+        </div>
+        
+        <h1 class="text-xl font-extrabold tracking-tight">@ebookuntukmu</h1>
+        <p class="text-emerald-100 text-xs mt-1 font-medium">Kurasi Perpustakaan Digital Mahasiswa & Referensi Kuliah</p>
+    </div>
+
+    <!-- Bio & Value Proposition Card (Anonim) -->
+    <div class="px-5 -mt-9 relative z-10">
+        <div class="bg-white rounded-2xl p-4 shadow-md border border-slate-100 text-center">
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Dikurasi langsung oleh <span class="font-semibold text-slate-800">Tim EbookUntukmu</span>. Menyediakan koleksi literatur kuliah, <em>textbook</em> standar internasional, serta bacaan pengembangan diri yang tersusun rapi dalam folder terstruktur.
+            </p>
+            <div class="grid grid-cols-3 gap-2 mt-3 pt-3 border-t border-slate-100 text-center">
+                <div>
+                    <p class="text-sm font-extrabold text-emerald-700">1x Bayar</p>
+                    <p class="text-[11px] text-slate-500">Tanpa Langganan</p>
+                </div>
+                <div class="border-x border-slate-100">
+                    <p class="text-sm font-extrabold text-emerald-700">Instan</p>
+                    <p class="text-[11px] text-slate-500">Terkirim ke Email</p>
+                </div>
+                <div>
+                    <p class="text-sm font-extrabold text-emerald-700">36+ Folder</p>
+                    <p class="text-[11px] text-slate-500">Rapi & Terstruktur</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section Title -->
+    <div class="px-5 mt-7 mb-3 flex items-center justify-between">
+        <h2 class="text-sm font-bold text-slate-800 uppercase tracking-wider">Katalog Perpustakaan Digital</h2>
+        <span class="text-[11px] text-emerald-700 font-semibold bg-emerald-50 px-2.5 py-0.5 rounded-full">Pilih Paket</span>
+    </div>
+
+    <!-- Daftar Produk -->
+    <div class="px-5 space-y-4">
+
+        <!-- PRODUK 1: PERPUSTAKAAN DIGITAL AKUNTANSI -->
+        <div class="bg-white rounded-2xl border-2 border-emerald-600 p-4 shadow-sm relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-emerald-600 text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl uppercase tracking-wide">
+                Terlaris Mahasiswa FEB
+            </div>
+
+            <div class="pr-16">
+                <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md">Referensi Kuliah & Skripsi</span>
+                <h3 class="text-base font-extrabold text-slate-900 mt-1.5 leading-snug">
+                    Perpustakaan Digital Akuntansi: Textbook Kieso & Materi Kuliah
+                </h3>
+            </div>
+
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Kumpulan literatur teori utama standar internasional & referensi 12+ mata kuliah inti (Semester 1–8) dalam 17+ folder rapi.
+            </p>
+
+            <ul class="mt-3 space-y-1.5 text-xs text-slate-700">
+                <li class="flex items-start gap-2">
+                    <span class="text-emerald-600 font-bold">✓</span>
+                    <span><strong>Textbook Utama:</strong> Kieso Intermediate (18th & IFRS), Weygandt Financial, Cengage, & Cambridge.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <span class="text-emerald-600 font-bold">✓</span>
+                    <span><strong>12+ Mata Kuliah:</strong> Pengantar, Keuangan, Biaya, Manajemen, Auditing, Perpajakan, SIA, ALK, Syariah & Sektor Publik.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <span class="text-emerald-600 font-bold">✓</span>
+                    <span><strong>Bonus Pelengkap:</strong> Modul Rapid Review, Bank Soal Teori, serta latihan kasus Accurate Online & Siklus Excel.</span>
+                </li>
+            </ul>
+
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                <div>
+                    <span class="text-xs text-slate-400 line-through block">Rp129.000</span>
+                    <span class="text-lg font-extrabold text-slate-900">Rp25.000</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button onclick="openModal('modal-akuntansi')" class="px-3 py-2.5 rounded-xl text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition">
+                        Detail Isi
+                    </button>
+                    <a href="https://lynk.id/ebookuntukmu/yx28xky8kgy2/checkout" target="_blank" rel="noopener noreferrer" class="card-hover px-4 py-2.5 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm shadow-emerald-200">
+                        Akses Sekarang →
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUK 2: GUDANG E-BOOK MAHASISWA (19 KATEGORI UMUM) -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+            <div>
+                <span class="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded-md">All-In-One Digital Library</span>
+                <h3 class="text-base font-extrabold text-slate-900 mt-1.5 leading-snug">
+                    Gudang E-Book Mahasiswa: 19 Kategori Skill, Bisnis & Novel
+                </h3>
+            </div>
+
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Ratusan koleksi bacaan pengembangan diri, bisnis, teknologi AI, referensi ujian, hingga fiksi populer dalam 19 folder terkurasi.
+            </p>
+
+            <ul class="mt-3 space-y-1.5 text-xs text-slate-700">
+                <li class="flex items-start gap-2">
+                    <span class="text-teal-600 font-bold">✓</span>
+                    <span><strong>Skill & Finansial:</strong> Panduan AI, Strategi Bisnis, Investasi Crypto & dasar Forex.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <span class="text-teal-600 font-bold">✓</span>
+                    <span><strong>Self-Improvement & Mindset:</strong> Buku best-seller produktivitas, Psikologi, & Kerohanian.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <span class="text-teal-600 font-bold">✓</span>
+                    <span><strong>Ujian & Hiburan:</strong> Materi Hukum, Teknik Sipil, UTBK, CPNS (SKD/SKB), Novel Tere Liye & Manga.</span>
+                </li>
+            </ul>
+
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                <div>
+                    <span class="text-xs text-slate-400 line-through block">Rp99.000</span>
+                    <span class="text-lg font-extrabold text-slate-900">Rp25.000</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button onclick="openModal('modal-umum')" class="px-3 py-2.5 rounded-xl text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition">
+                        Detail Isi
+                    </button>
+                    <a href="https://lynk.id/ebookuntukmu/e0mv0lq4mrwk/checkout" target="_blank" rel="noopener noreferrer" class="card-hover px-4 py-2.5 rounded-xl text-xs font-bold text-white bg-slate-900 hover:bg-slate-800 shadow-sm">
+                        Akses Sekarang →
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Cara Kerja / Alur Pembelian Otomatis -->
+    <div class="px-5 mt-8">
+        <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200/80">
+            <h3 class="text-xs font-extrabold text-slate-800 uppercase tracking-wider mb-3">Cara Kerja Akses Otomatis</h3>
+            <div class="space-y-3 text-xs">
+                <div class="flex items-start gap-3">
+                    <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-800 font-bold flex items-center justify-center shrink-0 text-[11px]">1</span>
+                    <p class="text-slate-600"><strong class="text-slate-800">Pilih Paket & Isi Email:</strong> Klik tombol akses, lalu masukkan alamat Gmail aktifmu di halaman checkout Lynk.id.</p>
+                </div>
+                <div class="flex items-start gap-3">
+                    <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-800 font-bold flex items-center justify-center shrink-0 text-[11px]">2</span>
+                    <p class="text-slate-600"><strong class="text-slate-800">Bayar via QRIS / E-Wallet:</strong> Scan kode QRIS menggunakan ShopeePay, GoPay, DANA, OVO, atau Mobile Banking.</p>
+                </div>
+                <div class="flex items-start gap-3">
+                    <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-800 font-bold flex items-center justify-center shrink-0 text-[11px]">3</span>
+                    <p class="text-slate-600"><strong class="text-slate-800">Link Langsung Terbuka:</strong> Sistem otomatis mengirim tautan Google Drive ke emailmu detik itu juga.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Singkat -->
+    <div class="px-5 mt-6">
+        <h3 class="text-xs font-extrabold text-slate-800 uppercase tracking-wider mb-2.5">Pertanyaan Umum (FAQ)</h3>
+        <div class="space-y-2">
+            <details class="group bg-white border border-slate-200 rounded-xl p-3 text-xs">
+                <summary class="font-bold text-slate-800 cursor-pointer list-none flex justify-between items-center">
+                    Apakah bisa dibaca lewat HP?
+                    <span class="text-slate-400 group-open:rotate-180 transition-transform">▼</span>
+                </summary>
+                <p class="text-slate-600 mt-2 leading-relaxed">Bisa. Semua file berformat digital (PDF/EPUB/XLSX) yang dapat dibuka langsung melalui aplikasi Google Drive di HP, tablet, maupun laptop.</p>
+            </details>
+
+            <details class="group bg-white border border-slate-200 rounded-xl p-3 text-xs">
+                <summary class="font-bold text-slate-800 cursor-pointer list-none flex justify-between items-center">
+                    Apakah ada biaya langganan bulanan?
+                    <span class="text-slate-400 group-open:rotate-180 transition-transform">▼</span>
+                </summary>
+                <p class="text-slate-600 mt-2 leading-relaxed">Tidak ada. Pembayaran hanya dilakukan satu kali di awal tanpa biaya perpanjangan bulanan atau tahunan.</p>
+            </details>
+
+            <details class="group bg-white border border-slate-200 rounded-xl p-3 text-xs">
+                <summary class="font-bold text-slate-800 cursor-pointer list-none flex justify-between items-center">
+                    Bagaimana jika link tidak masuk ke kotak masuk email?
+                    <span class="text-slate-400 group-open:rotate-180 transition-transform">▼</span>
+                </summary>
+                <p class="text-slate-600 mt-2 leading-relaxed">Cek folder <strong>Spam</strong> atau <strong>Promosi</strong> pada Gmail-mu. Tautan juga langsung muncul di layar konfirmasi pembayaran sukses Lynk.id.</p>
+            </details>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-10 px-5 text-center">
+        <p class="text-[11px] text-slate-400">
+            © 2026 @ebookuntukmu • Powered by Lynk.id Checkout System
+        </p>
+    </footer>
+
+</div>
+
+<!-- MODAL DETAIL ISI AKUNTANSI -->
+<div id="modal-akuntansi" class="fixed inset-0 bg-black/50 z-50 hidden items-center justify-center p-4 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl max-w-[440px] w-full max-h-[85vh] flex flex-col shadow-xl overflow-hidden">
+        <div class="p-4 border-b border-slate-100 flex justify-between items-center bg-emerald-50/60">
+            <h4 class="font-extrabold text-sm text-slate-900">Daftar Folder Perpustakaan Akuntansi</h4>
+            <button onclick="closeModal('modal-akuntansi')" class="w-7 h-7 rounded-full bg-white text-slate-500 hover:text-slate-800 font-bold text-sm shadow-xs">✕</button>
+        </div>
+        <div class="p-4 overflow-y-auto text-xs text-slate-700 space-y-3 leading-relaxed">
+            <div>
+                <p class="font-bold text-emerald-800 mb-1">1. Textbook Internasional Utama</p>
+                <ul class="list-disc pl-4 space-y-1 text-slate-600">
+                    <li>Intermediate Accounting (18th Edition & IFRS 4th Edition) — Kieso, Weygandt, Warfield</li>
+                    <li>Financial Accounting (IFRS 3rd Edition) — Weygandt, Kimmel, Kieso</li>
+                    <li>Cengage Learning Accounting (27th Edition)</li>
+                    <li>Cambridge IGCSE & O Level Accounting Coursebook</li>
+                </ul>
+            </div>
+            <div>
+                <p class="font-bold text-emerald-800 mb-1">2. Struktur Folder Mata Kuliah (Semester 1–8)</p>
+                <ul class="list-disc pl-4 space-y-1 text-slate-600">
+                    <li>1. Pengantar Akuntansi & 2. Akuntansi Keuangan</li>
+                    <li>3. Akuntansi Biaya & 4. Akuntansi Manajemen</li>
+                    <li>5. Auditing & 6. Perpajakan</li>
+                    <li>7. Sistem Informasi Akuntansi (SIA)</li>
+                    <li>8. Akuntansi Sektor Publik & 9. Teori Akuntansi</li>
+                    <li>10. Analisis Laporan Keuangan</li>
+                    <li>11. Akuntansi Syariah & 12. Akuntansi Lingkungan</li>
+                    <li>41. Global Accounting</li>
+                </ul>
+            </div>
+            <div>
+                <p class="font-bold text-emerald-800 mb-1">3. Bonus Pelengkap & Bank Soal</p>
+                <ul class="list-disc pl-4 space-y-1 text-slate-600">
+                    <li>51. Rapid Review & Bank Soal Pembahasan Akuntansi Pengantar</li>
+                    <li>31. Soal Accurate Online & 32. Soal Siklus Excel</li>
+                    <li>33. Kumpulan Soal-Soal Teori</li>
+                </ul>
+            </div>
+        </div>
+        <div class="p-3 border-t border-slate-100 bg-slate-50 flex justify-end gap-2">
+            <button onclick="closeModal('modal-akuntansi')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 bg-white border border-slate-200">Tutup</button>
+            <a href="https://lynk.id/ebookuntukmu/yx28xky8kgy2/checkout" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-emerald-600">Lanjut Checkout</a>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL DETAIL ISI E-BOOK UMUM -->
+<div id="modal-umum" class="fixed inset-0 bg-black/50 z-50 hidden items-center justify-center p-4 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl max-w-[440px] w-full max-h-[85vh] flex flex-col shadow-xl overflow-hidden">
+        <div class="p-4 border-b border-slate-100 flex justify-between items-center bg-slate-100">
+            <h4 class="font-extrabold text-sm text-slate-900">Daftar 19 Kategori Gudang E-Book</h4>
+            <button onclick="closeModal('modal-umum')" class="w-7 h-7 rounded-full bg-white text-slate-500 hover:text-slate-800 font-bold text-sm shadow-xs">✕</button>
+        </div>
+        <div class="p-4 overflow-y-auto text-xs text-slate-700 space-y-3 leading-relaxed">
+            <div>
+                <p class="font-bold text-slate-900 mb-1">1. Upgrade Skill, Karier & Teknologi</p>
+                <ul class="list-disc pl-4 space-y-1 text-slate-600">
+                    <li>Belajar AI (Artificial Intelligence) untuk produktivitas</li>
+                    <li>Bisnis, Investasi Crypto, & Dasar-dasar Forex</li>
+                    <li>Referensi Hukum, Teknik Sipil, Persiapan UTBK, & Modul SKD/SKB CPNS</li>
+                </ul>
+            </div>
+            <div>
+                <p class="font-bold text-slate-900 mb-1">2. Pengembangan Diri & Pola Pikir</p>
+                <ul class="list-disc pl-4 space-y-1 text-slate-600">
+                    <li>Self-Improvement & Pengembangan Diri (Manajemen waktu & kebiasaan)</li>
+                    <li>Psikologi, Mindset, & Self-Motivation</li>
+                    <li>Non-Fiksi Umum & Kategori Kerohanian (Muslim yang Baik)</li>
+                </ul>
+            </div>
+            <div>
+                <p class="font-bold text-slate-900 mb-1">3. Bacaan Fiksi & Hiburan</p>
+                <ul class="list-disc pl-4 space-y-1 text-slate-600">
+                    <li>Koleksi Novel Tere Liye & Novel Populer</li>
+                    <li>Koleksi Manga & E-Book Random untuk waktu luang</li>
+                </ul>
+            </div>
+        </div>
+        <div class="p-3 border-t border-slate-100 bg-slate-50 flex justify-end gap-2">
+            <button onclick="closeModal('modal-umum')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 bg-white border border-slate-200">Tutup</button>
+            <a href="https://lynk.id/ebookuntukmu/e0mv0lq4mrwk/checkout" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-slate-900">Lanjut Checkout</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    function openModal(modalId) {
+        const modal = document.getElementById(modalId);
+        if (modal) {
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+    }
+
+    function closeModal(modalId) {
+        const modal = document.getElementById(modalId);
+        if (modal) {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+    }
+
+    window.addEventListener('click', function(event) {
+        if (event.target.id === 'modal-akuntansi' || event.target.id === 'modal-umum') {
+            closeModal(event.target.id);
+        }
+    });
+</script>
+
+</body>
+</html>
